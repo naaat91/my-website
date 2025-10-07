@@ -1,0 +1,243 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #d9f99d;
+  color: #14532d;
+}
+
+nav {
+  background-color: #14532d;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  font-size: 1.5em;
+  color: white;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  padding: 2em 1em;
+}
+
+.hero .logo-img {
+  width: 180px;
+  margin-bottom: 1em;
+}
+
+.products {
+  padding: 2em 1em;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 1em;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.329);
+  border-radius: 8px;
+  padding: 1em;
+  margin: 1em auto;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  max-height: 350px; /* Increase this value to make images taller */
+  object-fit: cover;
+  border-radius: 8px;
+}
+}
+
+footer {
+  background-color: #14532d;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+}
+.hero-img {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 1em;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.whatsapp-image {
+  text-align: center;
+  margin: 2em 0;
+}
+
+.lady-img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.order-button {
+  display: inline-block;
+  margin-top: 1em;
+  background-color: #14532d;         /* Dark green */
+  color: white;
+  padding: 0.9em 1.5em;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.order-button:hover {
+  background-color: #0e3c1f;         /* Slightly darker green on hover */
+  transform: scale(1.03);
+}
+.about {
+  padding: 2em 1em;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.about h1 {
+  margin-bottom: 0.5em;
+  font-size: 2em;
+}
+
+.testimonials {
+  background-color: white;
+  padding: 2em 1em;
+  text-align: center;
+}
+
+.testimonials h2 {
+  margin-bottom: 1.5em;
+}
+
+.testimonial-grid {
+  display: grid;
+  gap: 1.5em;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  max-width: 1000px;
+  margin: auto;
+}
+
+.testimonial-card {
+  background-color: #f0fdf4;
+  padding: 1.5em;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1em;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.testimonial-card h3 {
+  margin: 0.5em 0 0.3em;
+  font-size: 1.1em;
+}
+
+.testimonial-card p {
+  font-size: 0.95em;
+  line-height: 1.4em;
+}
+
+.testimonial-single {
+  display: flex;
+  justify-content: center;
+  margin-top: 2em;
+}
+.testimonial-card.standout {
+  background-color: #d9f99d;
+  border: 2px solid #14532d;
+  transform: scale(1.02);
+}
+.contact-intro {
+  text-align: center;
+  padding: 2em 1em;
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+}
+
+.contact-button {
+  display: inline-block;
+  background-color: #14532d;
+  color: white;
+  font-weight: bold;
+  padding: 0.9em 1.5em;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.contact-button i {
+  margin-right: 10px;
+  font-size: 1.2em;
+  vertical-align: middle;
+}
+
+.contact-button:hover {
+  background-color: #0e3c1f;
+  transform: scale(1.03);
+}
+
+.contact-image {
+  text-align: center;
+  padding: 2em 1em;
+}
+
+.contact-img {
+  width: 110%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}.contact-address {
+  text-align: center;
+  margin-top: 1.5em;
+  font-size: 1rem;
+  color: #14532d;
+}
+
+.contact-address i {
+  margin-right: 8px;
+  color: #14532d;
+}
+
